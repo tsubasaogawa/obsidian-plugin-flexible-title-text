@@ -1,6 +1,6 @@
 {
   "name": "obsidian-plugin-fixed-title",
-  "version": "1.0.0",
+  "version": "0.0.0",
   "description": "Obsidian plugin that sets the title bar to \"<Vault Name> - Obsidian <Version>\".",
   "main": "main.js",
   "scripts": {
