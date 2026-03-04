@@ -1,0 +1,10 @@
+{
+  "id": "fixed-title",
+  "name": "Fixed Title",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Sets the Obsidian title bar to \"<Vault Name> - Obsidian <Version>\".",
+  "author": "Tsubasa Ogawa",
+  "authorUrl": "https://github.com/tsubasaogawa",
+  "isDesktopOnly": false
+}
