@@ -1,1 +1,1 @@
-# obsidian-plugin-fixed-title
+# obsidian-plugin-flexible-title-text

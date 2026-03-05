@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-plugin-fixed-title",
+  "name": "obsidian-plugin-flexible-title-text",
   "version": "0.0.0",
   "description": "Obsidian plugin that changes the title bar string.",
   "main": "main.js",
