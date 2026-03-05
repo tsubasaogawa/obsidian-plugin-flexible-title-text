@@ -1,19 +1,19 @@
 import { Plugin, PluginSettingTab, App, Setting } from "obsidian";
 
-interface FixedTitlePluginSettings {
+interface FlexibleTitleTextPluginSettings {
 	titleTemplate: string;
 }
 
-const DEFAULT_SETTINGS: FixedTitlePluginSettings = {
+const DEFAULT_SETTINGS: FlexibleTitleTextPluginSettings = {
 	titleTemplate: "{vaultName} - Obsidian {version}",
 };
 
-export default class FixedTitlePlugin extends Plugin {
-	settings: FixedTitlePluginSettings;
+export default class FlexibleTitleTextPlugin extends Plugin {
+	settings: FlexibleTitleTextPluginSettings;
 
 	async onload() {
 		await this.loadSettings();
-		this.addSettingTab(new FixedTitleSettingTab(this.app, this));
+		this.addSettingTab(new FlexibleTitleTextSettingTab(this.app, this));
 
 		this.updateTitle();
 
@@ -51,10 +51,10 @@ export default class FixedTitlePlugin extends Plugin {
 	}
 }
 
-class FixedTitleSettingTab extends PluginSettingTab {
-	plugin: FixedTitlePlugin;
+class FlexibleTitleTextSettingTab extends PluginSettingTab {
+	plugin: FlexibleTitleTextPlugin;
 
-	constructor(app: App, plugin: FixedTitlePlugin) {
+	constructor(app: App, plugin: FlexibleTitleTextPlugin) {
 		super(app, plugin);
 		this.plugin = plugin;
 	}
