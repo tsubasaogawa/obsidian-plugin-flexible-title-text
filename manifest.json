@@ -3,7 +3,7 @@
   "name": "Flexible Title Text",
   "version": "0.0.0",
   "minAppVersion": "0.15.0",
-  "description": "Change the Obsidian title string.",
+  "description": "Change the Obsidian title text.",
   "author": "Tsubasa Ogawa",
   "authorUrl": "https://github.com/tsubasaogawa",
   "isDesktopOnly": false

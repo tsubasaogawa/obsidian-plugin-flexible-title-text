@@ -5,7 +5,7 @@ interface FlexibleTitleTextPluginSettings {
 }
 
 const DEFAULT_SETTINGS: FlexibleTitleTextPluginSettings = {
-	titleTemplate: "{vaultName} - Obsidian {version}",
+	titleTemplate: "{vaultName} - Obsidian",
 };
 
 export default class FlexibleTitleTextPlugin extends Plugin {
@@ -44,10 +44,8 @@ export default class FlexibleTitleTextPlugin extends Plugin {
 
 	updateTitle() {
 		const vaultName = this.app.vault.getName();
-		const version = (this.app as any).version ?? "";
 		document.title = this.settings.titleTemplate
-			.replace(/\{vaultName\}/g, vaultName)
-			.replace(/\{version\}/g, version);
+			.replace(/\{vaultName\}/g, vaultName);
 	}
 }
 
@@ -66,7 +64,7 @@ class FlexibleTitleTextSettingTab extends PluginSettingTab {
 		new Setting(containerEl)
 			.setName("Title template")
 			.setDesc(
-				"Template for the window title. Use {vaultName} for the vault name and {version} for the Obsidian version."
+				"Template for the window title. Use {vaultName} for the vault name."
 			)
 			.addText((text) =>
 				text
