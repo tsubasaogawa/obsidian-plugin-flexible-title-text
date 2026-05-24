@@ -14,5 +14,17 @@ An Obsidian plugin to customize the window title bar text.
 2. Go to **Settings** > **Flexible Title Text**.
 3. Set your preferred **Title template** (e.g., `{vaultName} | Notes`).
 
+## Release verification (maintainers)
+
+Each release build of `main.js` is attested with [GitHub artifact attestations](https://docs.github.com/en/actions/security-guides/using-artifact-attestations-to-establish-provenance-for-builds).
+
+To verify a downloaded `main.js`:
+
+```sh
+gh attestation verify main.js --repo tsubasaogawa/obsidian-plugin-flexible-title-text
+```
+
+A successful verification confirms the file was built by the official release workflow and has not been tampered with.
+
 ## License
 MIT
