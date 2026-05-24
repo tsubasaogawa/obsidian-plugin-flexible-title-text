@@ -1,6 +1,6 @@
 {
   "name": "obsidian-plugin-flexible-title-text",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Obsidian plugin that changes the title bar string.",
   "main": "main.js",
   "scripts": {
@@ -11,7 +11,6 @@
   "author": "Tsubasa Ogawa",
   "license": "MIT",
   "devDependencies": {
-    "builtin-modules": "3.3.0",
     "esbuild": "^0.25.5",
     "tslib": "2.4.0",
     "typescript": "^5.8.3"
